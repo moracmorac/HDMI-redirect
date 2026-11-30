@@ -1,4 +1,4 @@
-﻿package com.example.hdmiredirect;
+package com.example.hdmiredirect;
 
 import android.app.Activity;
 import android.content.ComponentName;
